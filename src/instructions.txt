@@ -1,0 +1,19 @@
+Project Structure
+App
+ - Header
+ - Main 
+    - Card
+     - Card
+      - Card
+  - Courses
+   - section header 
+   - Course  
+   - Course 
+   - Course 
+  - Reviews  
+   - section header 
+     - Review
+     - Review
+     - Review
+   - join Us
+    -Footer     
